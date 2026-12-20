@@ -121,15 +121,4 @@ if __name__ == "__main__":
         }
     ]
 
-    LIVE_RPC_NODE_URL = "https://alchemy.com"
-    DEPLOYED_CONTRACT_ADDRESS = "0x0000000000000000000000000000000000000000"
-    YOUR_PRIVATE_KEY = "0x0000000000000000000000000000000000000000000000000000000000000000"
-
-    harness = CRARuntimeHarness(
-        process_id="NODE_CU_001", 
-        cycle_limit=1000, 
-        rpc_url=LIVE_RPC_NODE_URL,
-        contract_address=DEPLOYED_CONTRACT_ADDRESS,
-        private_key=YOUR_PRIVATE_KEY
-    )
-    harness.run_harness_suite(execution_pipeline, malicious_node_signer="0x95222290DD7278Aa3Dddd389Cc1E1d165CC4BAfe")
+    print('Live harness skipped: placeholder RPC/key config')
